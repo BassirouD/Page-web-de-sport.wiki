@@ -8,10 +8,10 @@ Les patients atteints de surpoids, de maladies cardiovasculaires, de diabète et
 
 
 
-LE DIABETE
+#LE DIABETE
 ![Photo](http://cache.magicmaman.com/data/photo/w800_c18/4j/diabete-gestationnel1.jpg)
 
 
 
-LA SOLUTION
+#LA SOLUTION
 ![Photo](https://ze-mag.info/wp-content/uploads/2017/03/comment-debuter-le-footing-16038.jpg)
