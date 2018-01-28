@@ -8,3 +8,6 @@ Le bien être qui accompagne la préparation physique s'explique notamment par u
 La santé est un état de bien-être complet physique, mental et social, et ne consiste pas seulement en une absence de maladie ou d'infirmité.
 
 ![Photo](http://www.entrepatients.net/sites/default/files/imagecache/ep_300_300/dossiers/coeur-muscle.jpg)
+
+
+![Photo](http://www.tahitinews.co/wp-content/uploads/2013/10/prevention-sante.jpg)
