@@ -5,3 +5,8 @@ LE SURPOIDS
 
 
 ![Photo](https://www.urbanlmfit.com/wp-content/uploads/2016/08/Le-surpoids-et-l%E2%80%99obe%CC%81site%CC%81-re%CC%81duisent-l%E2%80%99espe%CC%81rance-de-vie.jpg)
+
+
+
+LE DIABETE
+![Photo](http://cache.magicmaman.com/data/photo/w800_c18/4j/diabete-gestationnel1.jpg)
