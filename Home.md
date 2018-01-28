@@ -13,5 +13,5 @@ Les patients atteints de surpoids, de maladies cardiovasculaires, de diabète et
 
 
 
-> # LA SOLUTION
+> # LA SOLUTION: LE SPORT
 ![Photo](https://ze-mag.info/wp-content/uploads/2017/03/comment-debuter-le-footing-16038.jpg)
