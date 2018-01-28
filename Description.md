@@ -21,5 +21,5 @@ Ensuite une n'autre partie pour donner quelques exemples de sports qu'on peut fa
 Une parie ou se trouve des liens pour visionner des videos de fitness pour la motivation.
 
 
-Et une petite partie "Bonus" pour expliquer comment suivre une alimentation saine et équilibrée:
+Et une petite partie "Bonus" pour expliquer comment suivre une alimentation saine et équilibrée.
 
