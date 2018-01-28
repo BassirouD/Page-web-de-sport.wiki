@@ -10,3 +10,8 @@ LE SURPOIDS
 
 LE DIABETE
 ![Photo](http://cache.magicmaman.com/data/photo/w800_c18/4j/diabete-gestationnel1.jpg)
+
+
+
+LA SOLUTION
+![Photo](https://i.ytimg.com/vi/OaYaeP9Gwgo/hqdefault.jpg)
